@@ -12,53 +12,52 @@ Options:
  numeric/text log levels in the 
  form FROM..TO. The log levels 
  are the usual syslog log levels 
- as documented in syslog(3),i.e.  "emerg" (0), "alert" (1), "crit" 
- (2), "err" (3), "warning" (4), 
- "notice" (5), "info" (6), 
- "debug" (7). If a single log 
- level is specified, all 
- messages with this log level or 
- a lower (hence more important) 
- log level are shown. If a range 
- is specified, all messages 
- within the range are shown,
- including both the start and 
- the end value of the range. 
- This will add "PRIORITY" 
- matches for the specified 
- priorities.
+ as documented in syslog(3),i.e.  
+ "emerg" (0), "alert" (1),"crit" 
+ (2),"err" (3), "warning" (4), 
+ "notice" (5), "info"(6),"debug" 
+ (7). If a single log level is 
+ specified, all messages with 
+ this log level or a lower 
+ (hence more important) log 
+ level are shown. If a range is 
+ specified, all messages within 
+ the range are shown, including 
+ both the start and the end 
+ value of the range. This will 
+ add "PRIORITY=" matches for the 
+ specified priorities.
 * Output:
-
-
 
 
 2)-c Option:
-* -c, --cursor=
-* Description:Start showing 
+*-c, --cursor=
+*Description: Start showing 
  entries from the location in 
  the journal specified by the 
  passed cursor.
-* Output:
+*Output:
+
 
 
 3)-S Option:
 *-S, --since=
-*Start showing entries on or 
- newer than the specified date, 
- or on or older than the
- specified date, respectively. 
- Date specifications should be 
- of the format "2012-10-30
- 18:17:16". If the time part is 
- omitted, "00:00:00" is assumed. 
- If only the seconds component 
- is omitted, ":00" is assumed. 
- If the date component is 
- omitted, the current
- day is assumed. Alternatively 
- the strings "yesterday", 
- "today", "tomorrow" are
- understood, which refer to 
+*Description:Start showing 
+ entries on or newer than the 
+ specified date, or on or older 
+ than the specified date, 
+ respectively. Date 
+ specifications should be of the 
+ format "2012-10-30 18:17:16".If 
+ the time part is omitted, 
+ "00:00:00" is assumed. If only 
+ the seconds component is 
+ omitted, ":00" is assumed. If 
+ the date component is omitted, 
+ the current day is assumed. 
+ Alternatively the strings  
+ "yesterday", "today","tomorrow" 
+ are understood, which refer to 
  00:00:00 of the day before the 
  current day, the current day, 
  or the day after the current 
@@ -74,23 +73,25 @@ Options:
  output=short-full prints 
  timestamps that follow 
  precisely this format.
-* Output:
+*Output:
 
 
-
-4)-F Option
-* -F, --field=
-* Description:Print all possible 
-  data values the specified 
-  field can take in all entries 
-  of the journal.
-* Output:
-
+4)-F Option:
+*-F, --field=
+*Description:Print all possible 
+ data values the specified field 
+ can take in all entries of the
+ journal.
+*Output:
 
 
-5)-N Option
-* -N, --fields
+5)-N Option:
+*-N, --fields
 *Description:Print all field 
  names currently used in all 
  entries of the journal.
-* Output:
+*Output:
+
+
+
+
