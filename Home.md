@@ -102,7 +102,13 @@ Output:
  names currently used in all 
  entries of the journal.
 
- Output:
+ Output:![screenshot 23](https://user-images.githubusercontent.com/43228553/45949692-5e628e00-c01a-11e8-8f17-8bddbe90ad24.png)
+
+![screenshot 25](https://user-images.githubusercontent.com/43228553/45949675-4be85480-c01a-11e8-9eb9-2cea8ced6957.png)
+
+![screenshot 17](https://user-images.githubusercontent.com/43228553/45949651-370bc100-c01a-11e8-8982-22e8b52eded4.png)
+
+
 
 
 
