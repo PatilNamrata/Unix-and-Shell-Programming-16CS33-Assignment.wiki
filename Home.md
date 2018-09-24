@@ -2,8 +2,10 @@ Welcome to the Unix-and-Shell-Programming-16CS33-Assignment wiki!
 **Command:journalctl**
 Options:
 1)-p Option:
-*-p, --priority=
-*Description:Filter output by 
+
+-p, --priority=
+
+ Description:Filter output by
  message priorities or priority 
  ranges. Takes either a single 
  numeric or textual log level 
@@ -27,22 +29,26 @@ Options:
  value of the range. This will 
  add "PRIORITY=" matches for the 
  specified priorities.
-* Output:
+ Output:
 
 
 2)-c Option:
-*-c, --cursor=
-*Description: Start showing 
+
+-c, --cursor=
+
+ Description: Start showing 
  entries from the location in 
  the journal specified by the 
  passed cursor.
-*Output:
+
+ Output:
 
 
 
 3)-S Option:
-*-S, --since=
-*Description:Start showing 
+ -S, --since=
+
+ Description:Start showing 
  entries on or newer than the 
  specified date, or on or older 
  than the specified date, 
@@ -73,24 +79,30 @@ Options:
  output=short-full prints 
  timestamps that follow 
  precisely this format.
-*Output:
+
+Output:
 
 
 4)-F Option:
-*-F, --field=
-*Description:Print all possible 
+ -F, --field=
+
+ Description:Print all possible 
  data values the specified field 
  can take in all entries of the
  journal.
-*Output:
+
+ Output:
 
 
 5)-N Option:
-*-N, --fields
-*Description:Print all field 
+
+ -N, --fields
+
+ Description:Print all field 
  names currently used in all 
  entries of the journal.
-*Output:
+
+ Output:
 
 
 
