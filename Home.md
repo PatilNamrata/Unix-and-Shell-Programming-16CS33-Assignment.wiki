@@ -1,51 +1,7 @@
 Welcome to the Unix-and-Shell-Programming-16CS33-Assignment wiki!
 **Command:journalctl**
 Options:
-1)-p Option:
-
--p, --priority=
-
- Description:Filter output by
- message priorities or priority 
- ranges. Takes either a single 
- numeric or textual log level 
- (i.e. between 0/"emerg" and 
- 7/"debug"), or a range of
- numeric/text log levels in the 
- form FROM..TO. The log levels 
- are the usual syslog log levels 
- as documented in syslog(3),i.e.  
- "emerg" (0), "alert" (1),"crit" 
- (2),"err" (3), "warning" (4), 
- "notice" (5), "info"(6),"debug" 
- (7). If a single log level is 
- specified, all messages with 
- this log level or a lower 
- (hence more important) log 
- level are shown. If a range is 
- specified, all messages within 
- the range are shown, including 
- both the start and the end 
- value of the range. This will 
- add "PRIORITY=" matches for the 
- specified priorities.
- Output:
-
-
-2)-c Option:
-
--c, --cursor=
-
- Description: Start showing 
- entries from the location in 
- the journal specified by the 
- passed cursor.
-
- Output:
-
-
-
-3)-S Option:
+1)-S Option:
  -S, --since=
 
  Description:Start showing 
@@ -82,8 +38,10 @@ Options:
 
 Output:
 
+![screenshot 23](https://user-images.githubusercontent.com/43228553/45949692-5e628e00-c01a-11e8-8f17-8bddbe90ad24.png)
 
-4)-F Option:
+
+2)-F Option:
  -F, --field=
 
  Description:Print all possible 
@@ -93,8 +51,10 @@ Output:
 
  Output:
 
+![screenshot 17](https://user-images.githubusercontent.com/43228553/45949651-370bc100-c01a-11e8-8982-22e8b52eded4.png)
 
-5)-N Option:
+
+3)-N Option:
 
  -N, --fields
 
@@ -102,11 +62,60 @@ Output:
  names currently used in all 
  entries of the journal.
 
- Output:![screenshot 23](https://user-images.githubusercontent.com/43228553/45949692-5e628e00-c01a-11e8-8f17-8bddbe90ad24.png)
+output:
 
 ![screenshot 25](https://user-images.githubusercontent.com/43228553/45949675-4be85480-c01a-11e8-9eb9-2cea8ced6957.png)
 
-![screenshot 17](https://user-images.githubusercontent.com/43228553/45949651-370bc100-c01a-11e8-8982-22e8b52eded4.png)
+
+
+4)-p Option:
+
+-p, --priority=
+
+ Description:Filter output by
+ message priorities or priority 
+ ranges. Takes either a single 
+ numeric or textual log level 
+ (i.e. between 0/"emerg" and 
+ 7/"debug"), or a range of
+ numeric/text log levels in the 
+ form FROM..TO. The log levels 
+ are the usual syslog log levels 
+ as documented in syslog(3),i.e.  
+ "emerg" (0), "alert" (1),"crit" 
+ (2),"err" (3), "warning" (4), 
+ "notice" (5), "info"(6),"debug" 
+ (7). If a single log level is 
+ specified, all messages with 
+ this log level or a lower 
+ (hence more important) log 
+ level are shown. If a range is 
+ specified, all messages within 
+ the range are shown, including 
+ both the start and the end 
+ value of the range. This will 
+ add "PRIORITY=" matches for the 
+ specified priorities.
+ Output:
+
+
+5)-c Option:
+
+-c, --cursor=
+
+ Description: Start showing 
+ entries from the location in 
+ the journal specified by the 
+ passed cursor.
+
+ Output:
+
+
+
+
+
+
+
 
 
 
