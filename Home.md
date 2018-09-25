@@ -1,6 +1,6 @@
 Welcome to the Unix-and-Shell-Programming-16CS33-Assignment wiki!
 
-**Command:journalctl**
+## Command:journalctl
 
 Options:
 ## 1)-S Option:
