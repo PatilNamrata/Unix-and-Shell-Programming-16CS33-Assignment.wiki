@@ -1,7 +1,9 @@
 Welcome to the Unix-and-Shell-Programming-16CS33-Assignment wiki!
+
 **Command:journalctl**
+
 Options:
-1)-S Option:
+## 1)-S Option:
  -S, --since=
 
  Description:Start showing 
@@ -41,7 +43,7 @@ Output:
 ![screenshot 23](https://user-images.githubusercontent.com/43228553/45949692-5e628e00-c01a-11e8-8f17-8bddbe90ad24.png)
 
 
-2)-F Option:
+## 2)-F Option:
  -F, --field=
 
  Description:Print all possible 
@@ -54,7 +56,7 @@ Output:
 ![screenshot 17](https://user-images.githubusercontent.com/43228553/45949651-370bc100-c01a-11e8-8982-22e8b52eded4.png)
 
 
-3)-N Option:
+## 3)-N Option:
 
  -N, --fields
 
@@ -68,7 +70,7 @@ output:
 
 
 
-4)-p Option:
+## 4)-p Option:
 
 -p, --priority=
 
@@ -96,10 +98,11 @@ output:
  value of the range. This will 
  add "PRIORITY=" matches for the 
  specified priorities.
+
  Output:
 
 
-5)-c Option:
+## 5)-c Option:
 
 -c, --cursor=
 
