@@ -111,7 +111,8 @@ output:
  the journal specified by the 
  passed cursor.
 
- Output:
+ Output:![screenshot 26](https://user-images.githubusercontent.com/43228553/46070691-09e71c00-c19c-11e8-84a0-031efe3a362f.png)
+
 
 
 
