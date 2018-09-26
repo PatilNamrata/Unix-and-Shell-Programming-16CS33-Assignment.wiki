@@ -99,7 +99,8 @@ output:
  add "PRIORITY=" matches for the 
  specified priorities.
 
- Output:
+ Output:![screenshot 27](https://user-images.githubusercontent.com/43228553/46070703-11a6c080-c19c-11e8-9dd3-37d77096f9d4.png)
+
 
 
 ## 5)-c Option:
